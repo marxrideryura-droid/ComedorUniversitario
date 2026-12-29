@@ -1,1 +1,0 @@
-typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"proyecto_final","l":"ComedorUniversitario"},{"p":"proyecto_final","l":"Estudiante"}];updateSearchResults();
